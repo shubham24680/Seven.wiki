@@ -28,6 +28,8 @@ lib/
 ├── main.dart
 ```
 
+## Navigation Flow
+
 ## Fonts
 - [Nunito](https://fonts.google.com/specimen/Nunito?preview.text=Movies&query=Nunito)
 
