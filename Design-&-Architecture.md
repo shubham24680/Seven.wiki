@@ -36,6 +36,7 @@ lib/
 ## Colors
 - **Black:** [Black](https://coolors.co/palette/f8f9fa-e9ecef-dee2e6-ced4da-adb5bd-6c757d-495057-343a40-212529)
 - **Violet:** [Violet](https://coolors.co/palette/10002b-240046-3c096c-5a189a-7b2cbf-9d4edd-c77dff-e0aaff)
+- **Red:** [Red](https://coolors.co/palette/250902-38040e-640d14-800e13-ad2831)
 - **Other:** [Optional](https://coolors.co/palette/f72585-b5179e-7209b7-560bad-480ca8-3a0ca3-3f37c9-4361ee-4895ef-4cc9f0)
 
 ## Icons
