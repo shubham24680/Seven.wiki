@@ -42,3 +42,8 @@ Build a simple streaming app prototype like Netflix/Apple TV+.
 - Netflix
 - Apple TV+
 
+## Fonts
+## Colors
+## Icons
+## Images
+
