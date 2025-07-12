@@ -22,6 +22,7 @@ Build a simple streaming app prototype like Netflix/Apple TV+.
 - Video Player with adaptive streaming of trailers of the movies
 - Search & Filters
 - Push Notifications
+- Only dark theme.
 
 ## Technical Requirements
 - Flutter v3.32.2.
