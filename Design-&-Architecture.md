@@ -29,6 +29,7 @@ lib/
 ```
 
 ## Navigation Flow
+<img width="1121" height="600" alt="Image" src="https://github.com/user-attachments/assets/4924c431-c344-4433-84d9-f6801f107b6f" />
 
 ## Fonts
 - [Nunito](https://fonts.google.com/specimen/Nunito?preview.text=Movies&query=Nunito)
