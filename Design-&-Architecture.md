@@ -2,30 +2,45 @@
 ```bash
 lib/
 ├── core/
-│   ├── constants/
-│   ├── services/                # Base API client
-│   ├── storage/                # SharedPreferences helper
-│   ├── theme/                # SharedPreferences helper
-│   ├── packages/             # Handle all packages
-│   └── routes/                 # GoRouter setup
-│
-├── models/                       # App-wide models/entities (optional per-feature too)
-│   └── movie_model.dart          # e.g. Movie DTO for parsing API
+│   ├── constants/                # App-wide constants (colors, strings, etc.) 
+│   │   └── assets/
+│   │       ├── images/           # PNG, SVGs
+│   │       ├── icons/
+│   │       └── fonts/
+│   ├── error/                    # Custom error classes
+│   ├── services/                 # Base API client, interceptors
+│   ├── storage/                  # SharedPreferences helpers
+│   ├── router/                   # GoRouter setup and config
+│   ├── utils/                    # Helpers, extensions, formatters
+│   └── widgets/                  # Common reusable widgets (buttons, loaders, etc.)
 │ 
-├── features/
-│   ├── onboarding/
-│   │   ├── Screens/       # OnboardingScreen
-│   │   └── Providers/     # ViewModel
-│   │ 
-│   ├── movies/
-│   │   ├── Screens/       # HomeScreen, SearchScreen, DetailScreen,
-│   │   └── Providers/     # ViewModel
-│   │ 
+├── models/                       # UI-level models or DTOs (optional, if not in data layer)
+│ 
+├── features/                     # Feature-based folder organization
+│   ├── splash/                   # Splash flow
+│   │   ├── presentation/         # SplashScreen
+│   │   └── provider/             # SplashProvider
+│   │
+│   ├── onboarding/               # Onboarding flow
+│   │   ├── presentation/         # OnboardingScreen, Page widgets
+│   │   └── provider/             # OnboardingViewModel or Provider
+│   │
+│   ├── movies/                   # Movies feature module
+│   │   ├── presentation/
+│   │   │   ├── screens/          # Home, Search, Detail screens
+│   │   │   └── widgets/          # MovieCard, MovieSlider, etc.
+│   │   ├── domain/               # OPTIONAL
+│   │   │   ├── entities/         # MovieEntity, GenreEntity
+│   │   │   ├── usecases/         # GetPopularMovies, SearchMovies
+│   │   │   └── repositories/     # Abstract repos
+│   │   └── provider/             # MovieProvider, SearchProvider
+│   │
 │   └── profile/
-│       ├── Screens/        # ProfileScreen
-│       └── Providers/     # ViewModel
-│
-├── main.dart
+│       ├── presentation/         # ProfileScreen
+│       └── provider/             # ProfileProvider
+
+main.dart                         # Entry point
+
 ```
 
 ## Navigation Flow
