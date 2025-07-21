@@ -17,7 +17,7 @@ This Wiki will guide you through every phase of the project — from idea to dep
 
 ## 🗂️ SDLC Phases
 
-1. [Requirement Gathering & Planning](./Requirement-Gathering)
+1. [Requirement Gathering & Planning](./Requirement-Gathering-and-Planning)
 2. [Design & Architecture](./Design-and-Architecture)
 3. [Development](./Development)
 4. [Testing](./Testing)
