@@ -3,27 +3,27 @@
 lib/
 ├── core/
 │   ├── constants/
-│   ├── utils/
-│   ├── network/                # Base API client
+│   ├── services/                # Base API client
 │   ├── storage/                # SharedPreferences helper
-│   ├── error/                  # Error handling classes
+│   ├── theme/                # SharedPreferences helper
+│   ├── packages/             # Handle all packages
 │   └── routes/                 # GoRouter setup
 │
+├── models/                       # App-wide models/entities (optional per-feature too)
+│   └── movie_model.dart          # e.g. Movie DTO for parsing API
+│ 
 ├── features/
 │   ├── onboarding/
-│   │   ├── presentation/       # OnboardingScreen, ViewModel
-│   │   ├── domain/             # UseCases, Entities, Repos (abstract)
-│   │   └── data/               # RepoImpl, DataSources
-│
+│   │   ├── Screens/       # OnboardingScreen
+│   │   └── Providers/     # ViewModel
+│   │ 
 │   ├── movies/
-│   │   ├── presentation/       # HomeScreen, SearchScreen, DetailScreen, ViewModels
-│   │   ├── domain/             # MovieEntity, UseCases, Repos (abstract)
-│   │   └── data/               # MovieRepoImpl, RemoteDataSource, DTOs
-│
-│   ├── profile/
-│   │   ├── presentation/       # ProfileScreen
-│   │   ├── domain/             # Entities, UseCases, Repos (abstract)
-│   │   └── data/               # Implementations
+│   │   ├── Screens/       # HomeScreen, SearchScreen, DetailScreen,
+│   │   └── Providers/     # ViewModel
+│   │ 
+│   └── profile/
+│       ├── Screens/        # ProfileScreen
+│       └── Providers/     # ViewModel
 │
 ├── main.dart
 ```
