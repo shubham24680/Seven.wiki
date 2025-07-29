@@ -19,3 +19,10 @@
           "Every story has a beginning, and this\none starts where the city ends\n— in the silence of the night."
     },
 ```
+## Fonts
+- staatliches 
+
+**OPTIONAL**
+- pirataOne
+- creepster
+- cinzelDecorative
