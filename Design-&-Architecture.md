@@ -59,3 +59,6 @@ main.dart                         # Entry point
 - **Filled:** [Iconsax Bold Oval Icons](https://www.svgrepo.com/collection/iconsax-bold-oval-icons/)
 - **Bordered:** [Solar Linear Icons](https://www.svgrepo.com/collection/solar-linear-icons/)
 
+## Layout
+- 360 x 690 (default)
+- android & IOS (portrait up only)
