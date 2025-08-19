@@ -34,10 +34,22 @@ Build a simple streaming app prototype like Netflix/Apple TV+.
 - Native Splash Screen and App Icons.
 
 ### Packages & Tools
-- JSON serialize
-- Build Runner
-- video_player
-- shimmer
+- flutter_native_splash: ^2.4.4
+- flutter_riverpod: ^2.6.1
+- go_router: ^13.2.0
+- http: ^1.2.2
+- json_annotation: ^4.8.1
+- shared_preferences: ^2.2.2
+- video_player: ^2.8.2
+- chewie: ^1.7.5
+- cached_network_image: ^3.3.1
+- shimmer: ^3.0.0
+- flutter_svg: ^2.0.10
+- intl: ^0.18.1
+- smooth_page_indicator: ^1.2.1
+- build_runner: ^2.4.8
+- json_serializable: ^6.7.1
+- flutter_lints: ^3.0.1
 
 ## Research
 - Netflix
