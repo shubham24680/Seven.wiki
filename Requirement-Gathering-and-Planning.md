@@ -30,7 +30,7 @@ Build a simple streaming app prototype like Netflix/Apple TV+.
 - Clean Architecture (Design pattern)
 - Go Router (Navigation)
 - Shared Preference (Local Storage)
-- Provider (State Management)
+- Riverpod (State Management)
 - Native Splash Screen and App Icons.
 
 ### Packages & Tools
