@@ -21,6 +21,7 @@
 ```
 ## Fonts
 - staatliches 
+- poppins
 
 **OPTIONAL**
 - pirataOne
