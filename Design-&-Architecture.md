@@ -6,12 +6,13 @@ lib/
 │   │   ├── api_constants
 │   │   ├── app_constants
 │   │   └── app_assets
+│   ├── customs/                  # Common reusable widgets (buttons, loaders, etc.)
+│   ├── packages/ 
+│   ├── router/                   # GoRouter setup and config
 │   ├── services/                 # Base API client, interceptors
 │   ├── storage/                  # SharedPreferences helpers
-│   ├── router/                   # GoRouter setup and config
-│   ├── utils/                    # Helpers, extensions, formatters
-│   └── widgets/                  # Common reusable widgets (buttons, loaders, etc.)
-│ 
+│   └── utils/                    # Helpers, extensions, formatters
+│                     
 ├── models/                       # UI-level models or DTOs (optional, if not in data layer)
 │ 
 ├── features/                     # Feature-based folder organization
