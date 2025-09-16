@@ -58,6 +58,10 @@ main.dart                         # Entry point
 ## Icons
 - **Filled:** [Iconsax Bold Oval Icons](https://www.svgrepo.com/collection/iconsax-bold-oval-icons/)
 - **Bordered:** [Solar Linear Icons](https://www.svgrepo.com/collection/solar-linear-icons/)
+### Alternative: 
+- **Bordered:** [Scarlab Oval Line](https://www.svgrepo.com/collection/scarlab-oval-line-icons/)
+- **Duo:** [Scarlab Duotone Line](https://www.svgrepo.com/collection/scarlab-duotone-line-vectors/)
+- **Filled:** [Scarlab Solid Oval Interface](https://www.svgrepo.com/collection/scarlab-solid-oval-interface-icons/)
 
 ## Layout
 - 360 x 690 (default)
