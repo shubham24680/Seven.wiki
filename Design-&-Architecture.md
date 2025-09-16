@@ -3,11 +3,9 @@
 lib/
 ├── core/
 │   ├── constants/                # App-wide constants (colors, strings, etc.) 
-│   │   └── assets/
-│   │       ├── images/           # PNG, SVGs
-│   │       ├── icons/
-│   │       └── fonts/
-│   ├── error/                    # Custom error classes
+│   │   ├── api_constants
+│   │   ├── app_constants
+│   │   └── app_assets
 │   ├── services/                 # Base API client, interceptors
 │   ├── storage/                  # SharedPreferences helpers
 │   ├── router/                   # GoRouter setup and config
@@ -26,13 +24,9 @@ lib/
 │   │   └── provider/             # OnboardingViewModel or Provider
 │   │
 │   ├── movies/                   # Movies feature module
-│   │   ├── presentation/
-│   │   │   ├── screens/          # Home, Search, Detail screens
-│   │   │   └── widgets/          # MovieCard, MovieSlider, etc.
-│   │   ├── domain/               # OPTIONAL
-│   │   │   ├── entities/         # MovieEntity, GenreEntity
-│   │   │   ├── usecases/         # GetPopularMovies, SearchMovies
-│   │   │   └── repositories/     # Abstract repos
+│   │   ├── error/                # Custom error classes
+│   │   ├── screens/              # Home, Search, Detail screens
+│   │   ├── widgets/              # MovieCard, MovieSlider, etc.
 │   │   └── provider/             # MovieProvider, SearchProvider
 │   │
 │   └── profile/
